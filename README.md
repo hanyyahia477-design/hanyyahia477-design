@@ -28,7 +28,8 @@ Aerospace Engineering student at **Queen's University Belfast**.
 
 <<div align="center">
 
-<img src="profile.jpg" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
+<img src="<img width="854" height="1361" alt="WhatsApp Image 2026-11-29 at 10 23 07 PM" src="https://github.com/user-attachments/assets/ab84d1cf-8e36-4ea9-b829-c066004a3573" />
+" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
 
 <h1>Yahia Ali</h1>
 
