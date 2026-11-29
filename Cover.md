@@ -24,7 +24,9 @@ Coming soon: see my pinned repositories below.
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/y-ali-998921213/) · [YouTube](https://www.youtube.com/@YOYTechnologies)
-
+## Projects
+- **[Rocket Flight Logger](https://github.com/hanyyahia477-design/rocket-flight-logger)**: ESP32 and sensors logging altitude and acceleration during flight.
+- **[Airfoil CFD Analysis](https://github.com/hanyyahia477-design/naca0012-cfd-analysis)**: Validated CFD results against NACA data.
 <!--
 **hanyyahia477-design/hanyyahia477-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
