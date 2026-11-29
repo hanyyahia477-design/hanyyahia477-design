@@ -17,7 +17,7 @@ Coming soon: see my pinned repositories below.
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/y-ali-998921213/)
-
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 <!--
 **hanyyahia477-design/hanyyahia477-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
