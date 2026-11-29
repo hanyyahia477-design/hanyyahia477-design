@@ -1,4 +1,20 @@
-## Hi there 👋
+# Hi, I'm Yahia 👋
+
+Aerospace Engineering student at **Queen's University Belfast**.
+
+## What I'm interested in
+- Aircraft and rocket design
+- Flight dynamics and control
+- CFD and structural analysis
+
+## Skills
+`MATLAB` `Python` `CAD` `Git`
+
+## Projects
+Coming soon: see my pinned repositories below.
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/y-ali-998921213/)
 
 <!--
 **hanyyahia477-design/hanyyahia477-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
