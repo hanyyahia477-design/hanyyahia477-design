@@ -22,7 +22,7 @@ Aerospace Engineering student at **Queen's University Belfast**.
 Coming soon: see my pinned repositories below.
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/y-ali-998921213/)
+[LinkedIn](https://www.linkedin.com/in/y-ali-998921213/) · [YouTube](https://www.youtube.com/@YOYTechnologies)
 
 <!--
 **hanyyahia477-design/hanyyahia477-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
