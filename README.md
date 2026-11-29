@@ -22,7 +22,7 @@
 
 <h2>About me</h2>
 
-<p>I’m an Aerospace Engineering student at Queen’s University Belfast. I design parts in SolidWorks, build electronics with Arduino and ESP32, and film and edit my tests. I’m looking for internships in aircraft, rocket or space systems.</p>
+<p>I’m an Aerospace Engineering student at Queen’s University Belfast. I design parts in SolidWorks, build electronics with Arduino and ESP32, Repair electronics, and film and edit. </p>
 
 <h2>What I’m interested in</h2>
 
