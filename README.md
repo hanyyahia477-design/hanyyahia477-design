@@ -38,7 +38,7 @@ Aerospace Engineering student at **Queen's University Belfast**.
 
 <p>
   <a href="https://hanyyahia477-design.github.io"><img src="https://img.shields.io/badge/Portfolio-0E2A47?style=for-the-badge" alt="Portfolio website"></a>
-  <a href="https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/y-ali-998921213/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/@YOYTechnologies"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
