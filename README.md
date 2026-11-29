@@ -2,7 +2,7 @@
 
 <<div align="center">
 
-<img src alt="WhatsApp Image 2026-11-29 at 10 26 49 PM" src="https://github.com/user-attachments/assets/64d78cc6-1b6d-4b06-8420-a7ae2a7b1d7f" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
+<img src="https://github.com/user-attachments/assets/ae73f3e7-64e6-418b-abba-31bbe8ead146" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
 
 <h1>Yahia Ali</h1>
 
