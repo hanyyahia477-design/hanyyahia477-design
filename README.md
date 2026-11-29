@@ -59,6 +59,12 @@
       <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge" alt="KiCad">
     </td>
   </tr>
+    <tr>
+    <td><b>Data and analysis</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel">
+    </td>
+  </tr>
   <tr>
     <td><b>Media and documentation</b></td>
     <td>
