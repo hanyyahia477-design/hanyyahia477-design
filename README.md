@@ -1,6 +1,6 @@
 
 
-<<div align="center">
+<div align="center">
 
 <img src="https://github.com/user-attachments/assets/ae73f3e7-64e6-418b-abba-31bbe8ead146" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
 
