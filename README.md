@@ -6,9 +6,11 @@ Aerospace Engineering student at **Queen's University Belfast**.
 - Aircraft and rocket design
 - Flight dynamics and control
 - CFD and structural analysis
+- Microcontrollers (ESP-32, Ardrino, STM-32)
+- Electronics repair (Laptops, Phones)
 
 ## Skills
-`MATLAB` `Python` `CAD` `Git`
+`MATLAB` `Python` `CAD` `AutoCad` `Solidworks` `KICad` `Video Editing` `Videography` `Photography` 
 
 ## Projects
 Coming soon: see my pinned repositories below.
