@@ -63,12 +63,15 @@
     </td>
   </tr>
   <tr>
+      <tr>
     <td><b>Electronics and embedded</b></td>
     <td>
       <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
       <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge" alt="ESP32">
       <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge" alt="KiCad">
+      <img src="https://img.shields.io/badge/LTspice-1565C0?style=for-the-badge" alt="LTspice">
     </td>
+  </tr>
   </tr>
     <tr>
     <td><b>Data and analysis</b></td>
@@ -83,12 +86,7 @@
       <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge" alt="Adobe Lightroom">
     </td>
   </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-    </td>
-  </tr>
+  
 </table>
 
 <h2>Projects</h2>
