@@ -51,6 +51,17 @@
       <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge" alt="AutoCAD">
     </td>
   </tr>
+    <tr>
+    <td><b>Manufacturing</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/3D_Printing-FF6F00?style=for-the-badge" alt="3D printing">
+      <img src="https://img.shields.io/badge/CNC_Machining-455A64?style=for-the-badge" alt="CNC machining">
+      <img src="https://img.shields.io/badge/Laser_Cutting-C62828?style=for-the-badge" alt="Laser cutting">
+      <img src="https://img.shields.io/badge/Waterjet_Cutting-0288D1?style=for-the-badge" alt="Waterjet cutting">
+      <img src="https://img.shields.io/badge/Composites-2E7D32?style=for-the-badge" alt="Composites">
+      <img src="https://img.shields.io/badge/Soldering-6A1B9A?style=for-the-badge" alt="Soldering">
+    </td>
+  </tr>
   <tr>
     <td><b>Electronics and embedded</b></td>
     <td>
