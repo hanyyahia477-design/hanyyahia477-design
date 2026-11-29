@@ -8,7 +8,7 @@
 
 <h3>Aerospace Engineering student at Queen’s University Belfast</h3>
 
-<p>Designing, building and testing flight hardware 🚀</p>
+<p>Designing, building and testing </p>
 
 <p>
   <a href="https://hanyyahia477-design.github.io"><img src="https://img.shields.io/badge/Portfolio-0E2A47?style=for-the-badge" alt="Portfolio website"></a>
