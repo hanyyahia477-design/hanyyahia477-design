@@ -1,4 +1,4 @@
-# Hi, I'm Yahia 👋
+# Hi, I'm Yahia
 
 Aerospace Engineering student at **Queen's University Belfast**.
 
