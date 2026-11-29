@@ -2,8 +2,7 @@
 
 <<div align="center">
 
-<img src="https://github.com/user-attachments/assets/ab84d1cf-8e36-4ea9-b829-c066004a3573" />
-" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
+<img src="https://github.com/user-attachments/assets/ab84d1cf-8e36-4ea9-b829-c066004a3573" alt="Yahia Ali" width="160" height="160" style="border-radius:50%">
 
 <h1>Yahia Ali</h1>
 
